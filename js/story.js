@@ -134,6 +134,7 @@ export async function beginChapter(n) {
     G.rage = Math.min(100, Math.max(G.rage, K.FLOOR[n] + (G.connorMode ? 12 : 0)));
     ui.setHudVisible(true);
     ui.updateHud();
+    await ui.fade(false, 250); // the card has its own dark background; never show it under the fade layer
     await ui.chapterCard(n, n === 1 && G.connorMode ? 'CONNOR MODE: Even Less Fair. Every light is red. Eli counts double. Your keys are hidden 47 more times.' : '');
     if (n === 1 && G.connorMode) { K.ach('connormode'); K.quest('keys47'); pickKeySpot(); }
     if (n < 7) {

@@ -18,7 +18,7 @@ button { font: inherit; color: inherit; }
 #stage { position: absolute; left: 50%; top: 50%; width: 960px; height: 600px; transform-origin: center; overflow: hidden; background: #000; }
 #cv { display: block; width: 960px; height: 600px; }
 #fx { position: absolute; inset: 0; pointer-events: none; opacity: 0; background: radial-gradient(ellipse at center, transparent 45%, rgba(170, 10, 0, .55) 100%); transition: opacity .6s; }
-#fade { position: absolute; inset: 0; background: #000; opacity: 1; pointer-events: none; z-index: 50; }
+#fade { position: absolute; inset: 0; background: #000; opacity: 1; pointer-events: none; z-index: 38; }
 #stage.glitching #cv { transform: translate(3px, -2px) skewX(2deg); filter: hue-rotate(90deg) contrast(1.4) !important; }
 #stage.glitching #dlg { transform: translateX(-4px); }
 
