@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,user-scalable=no">
+<title>Connor Simulator</title>
+<meta name="description" content="An ordinary life simulator set in southeastern Indiana.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bungee&family=Nunito:wght@600;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div id="stage">
+  <canvas id="cv" width="960" height="600"></canvas>
+  <div id="fx"></div>
+
+  <div id="hud" hidden>
+    <div id="hud-tl"><div id="chap"></div><div id="loc"></div></div>
+    <div id="hud-tr">
+      <div class="rage" data-lvl="0">
+        <div class="rage-top"><span>CONNOR RAGE METER</span><b id="rage-pct">0%</b></div>
+        <div class="rage-bar"><i id="rage-fill"></i></div>
+        <div id="rage-label">Mild confusion</div>
+      </div>
+      <div id="eli-score" hidden>
+        <span>ELI COMPARISON SCORE</span>
+        <div><b>Connor</b><em id="eli-me">0</em></div>
+        <div><b>Eli</b><em id="eli-him">0</em></div>
+      </div>
+    </div>
+    <div id="quests"></div>
+    <div id="hint">E interact · F truck · Esc menu · J journal · I inventory</div>
+  </div>
+
+  <div id="toasts"></div>
+
+  <div id="dlg" hidden>
+    <div class="dlg-name"></div>
+    <div class="dlg-text"></div>
+    <div class="dlg-choices"></div>
+    <div class="dlg-more">▼</div>
+  </div>
+
+  <div id="screen" hidden></div>
+
+  <div id="touch" hidden>
+    <div class="dpad">
+      <button data-key="KeyW" class="u">▲</button>
+      <button data-key="KeyA" class="l">◀</button>
+      <button data-key="KeyD" class="r">▶</button>
+      <button data-key="KeyS" class="d">▼</button>
+    </div>
+    <div class="acts">
+      <button data-key="Escape" class="sm">☰</button>
+      <button data-key="ShiftLeft" class="sm">RUN</button>
+      <button data-key="KeyF">F</button>
+      <button data-key="KeyE" class="big">E</button>
+    </div>
+  </div>
+
+  <div id="fade"></div>
+</div>
+<noscript>Connor Simulator needs JavaScript. Even Eli has JavaScript enabled.</noscript>
+<script type="module" src="js/main.js"></script>
+</body>
+</html>
